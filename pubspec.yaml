@@ -1,0 +1,20 @@
+name: lesson_03_widget_composition
+description: "Flutter الدرس 3 — الويدجتس والتركيب: شاشة بروفايل مقسّمة widgets صغيرة (قناة Mobile App A to Z)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
